@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paradise_Travel | Sua próxima aventura</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+header{
+    background-color:#004d80;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 5%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ff9900;
+}
+
+.hero{
+    height:70vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1920&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#ff9900;
+    color:white;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e68a00;
+}
+
+.destinations{
+    padding:60px 5%;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.destinations h2{
+    color:#004d80;
+    margin-bottom:40px;
+}
+
+.cards-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 8px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#004d80;
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+.info{
+    padding:60px 8%;
+    text-align:center;
+}
+
+.info h2{
+    color:#004d80;
+    margin-bottom:30px;
+}
+
+.info p{
+    font-size:18px;
+    line-height:1.8;
+    max-width:900px;
+    margin:10px auto;
+}
+
+form{
+    max-width:600px;
+    margin:30px auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button{
+    background:#004d80;
+    color:white;
+    padding:15px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0066aa;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Paradise_Travel</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#destinos">Destinos</a></li>
+<li><a href="#sobre">Sobre a Empresa</a></li>
+<li><a href="#contatos">Contatos</a></li>
+<li><a href="#reclamacoes">Reclamações e Sugestões</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+<h1>Descubra o seu próximo destino</h1>
+<p>Viaje com conforto, segurança e qualidade.</p>
+<a href="#destinos" class="btn">Explore Agora</a>
+</div>
+
+</section>
+
+<section id="destinos" class="destinations">
+
+<h2>Destinos</h2>
+
+<div class="cards-container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580661869408-55ab23f2ca6e?auto=format&fit=crop&w=600&q=80">
+<h3>Belo Horizonte</h3>
+<p>Conheça a capital mineira, famosa pela gastronomia, cultura e belas paisagens.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=600&q=80">
+<h3>Rio de Janeiro</h3>
+<p>Visite o Cristo Redentor, praias, Pão de Açúcar e diversos pontos turísticos.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=600&q=80">
+<h3>Manaus</h3>
+<p>Conheça o Teatro Amazonas, o Encontro das Águas e a Floresta Amazônica.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="sobre" class="info">
+
+<h2>Sobre a Empresa</h2>
+
+<p>
+A Paradise_Travel é uma empresa especializada em viagens de ônibus para diversos
+destinos do Brasil. Trabalhamos com conforto, segurança e pontualidade,
+oferecendo ônibus modernos e uma equipe preparada para proporcionar a melhor
+experiência aos nossos passageiros.
+</p>
+
+</section>
+
+<section id="contatos" class="info">
+
+<h2>Contatos</h2>
+
+<p><strong>Dono:</strong> João Silva - (31) 99999-0001</p>
+
+<p><strong>Gerente:</strong> Carlos Souza - (31) 99999-0002</p>
+
+<p><strong>Motorista:</strong> Marcos Oliveira - (31) 99999-0003</p>
+
+<p><strong>E-mail:</strong> paradisetravel@email.com</p>
+
+</section>
+
+<section id="reclamacoes" class="info">
+
+<h2>Reclamações e Sugestões</h2>
+
+<form>
+
+<input type="text" placeholder="Nome" required>
+
+<input type="email" placeholder="E-mail" required>
+
+<textarea rows="6" placeholder="Digite sua reclamação ou sugestão"></textarea>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>&copy; 2026 Paradise_Travel - Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
